@@ -64,11 +64,10 @@ The Looker Studio dashboard includes:
 * Monthly Revenue Trend
 * Inventory Health Table
 
-Dashboard export is available in:
+## 📊 Dashboards
+<img width="786" height="591" alt="image" src="https://github.com/user-attachments/assets/2ee754e1-e99e-46e7-9c77-514ecda253d1" />
+<img width="787" height="586" alt="image" src="https://github.com/user-attachments/assets/fdcb8fd1-346f-4186-8b7d-d20dcca35c9a" />
 
-`reports/Sales_Overview_Dashboard.pdf`
-
----
 
 ## 💡 Key Insights
 
@@ -87,6 +86,12 @@ Dashboard export is available in:
 
 ---
 
+
+## Business Recommendations
+- Replenish SKUs with DaysOfCover < 7 immediately
+- Focus marketing on high-profit categories
+- Monitor slow-moving inventory to reduce holding cost
+
 ## 🚀 How to Reproduce
 
 1. Load `inventory_sales_cleaned.csv` into Looker Studio
@@ -102,3 +107,4 @@ Dashboard export is available in:
 GitHub: [https://github.com/ms08724919483-ops](https://github.com/ms08724919483-ops)
 
 This project is part of my data analytics portfolio.
+
