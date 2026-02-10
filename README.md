@@ -101,10 +101,11 @@ The Looker Studio dashboard includes:
 
 ---
 
-## 📌 Author
-
-**Manish Sharma**
-GitHub: [https://github.com/ms08724919483-ops](https://github.com/ms08724919483-ops)
+## 📬 Contact
+**Manish Sharma**  
+🔗 LinkedIn: https://www.linkedin.com/in/manish-sharma-552b892b7/  
+🔗 GitHub: https://github.com/ms08724919483-ops
 
 This project is part of my data analytics portfolio.
+
 
